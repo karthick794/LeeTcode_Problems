@@ -21,11 +21,8 @@ public class TwoSum {
             int comp = target - numbers[i];
 
             if (numMap.containsKey(comp)) {
-
                 return new int[]{numMap.get(comp), i};
-
             } else {
-
                 numMap.put(numbers[i], i);
             }
         }
